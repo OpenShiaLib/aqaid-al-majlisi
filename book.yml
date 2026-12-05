@@ -1,0 +1,20 @@
+slug: aqaid-al-majlisi
+source_id: 3119
+source_key: "3119-fa-eteghdate majlesi"
+title:
+  original: "اعتقادات علامه مجلسي ( رضوان الله عليه ) - مناهج الحق و النجاه"
+  en: "Aqaid al-Majlisi"
+author:
+  original: "محمدباقر بن محمدتقی علامه مجلسی"
+language: "fa"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
