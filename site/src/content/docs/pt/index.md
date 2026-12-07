@@ -1,0 +1,10 @@
+---
+title: "aqaid-al-majlisi"
+description: "Este idioma ainda não foi traduzido."
+---
+# aqaid-al-majlisi
+
+> **Este idioma ainda não foi traduzido.**
+>
+> [Ler o texto original](/ar/)
+
